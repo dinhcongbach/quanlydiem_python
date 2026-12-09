@@ -1,4 +1,3 @@
-# quanlydiem_python
 BÀI TẬP THỰC HÀNH LINUX 4
 .THÔNG TIN SINH VIÊN 
 Họ tên: đinh công bách 
